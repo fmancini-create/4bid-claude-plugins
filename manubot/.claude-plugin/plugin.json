@@ -1,7 +1,7 @@
 {
   "name": "manubot",
   "displayName": "ManuBot",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "description": "ManuBot spiegato da Claude, passo passo: guasti segnalati da WhatsApp e Telegram, interventi, manutenzioni programmate e ditte esterne, con il link alla pagina giusta. Step-by-step help for ManuBot, in any language.",
   "author": {
     "name": "4 Bid srl",
@@ -24,6 +24,5 @@
     "italiano",
     "english"
   ],
-  "icon": "./icon.png",
   "privacyPolicyUrl": "https://www.4bid.it/privacy"
 }

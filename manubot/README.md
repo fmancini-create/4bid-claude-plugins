@@ -71,7 +71,7 @@ It does not read your data or change anything in ManuBot: it explains how to do 
 
 ## Dati e privacy
 
-Il plugin contiene solo testi e istruzioni (una skill con i suoi file di riferimento) e un'icona. Non esegue programmi, non si collega a nessun servizio, non scarica nulla e non invia, raccoglie o salva dati. Le risposte le scrive Claude usando questi testi. I link nelle risposte portano alle pagine di ManuBot, che l'utente apre se vuole.
+Il plugin contiene solo testi e istruzioni (una skill con i suoi file di riferimento). Non esegue programmi, non si collega a nessun servizio, non scarica nulla e non invia, raccoglie o salva dati. Le risposte le scrive Claude usando questi testi. I link nelle risposte portano alle pagine di ManuBot, che l'utente apre se vuole.
 
 Informativa privacy di 4 Bid srl: https://www.4bid.it/privacy
 

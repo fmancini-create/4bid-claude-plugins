@@ -1,7 +1,7 @@
 {
   "name": "hotelaccelerator",
   "displayName": "HotelAccelerator",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "description": "HotelAccelerator spiegato da Claude, passo passo: messaggi degli ospiti, WhatsApp, contatti, sito, marketing e turni, con il link alla pagina giusta. Step-by-step help for HotelAccelerator, in any language.",
   "author": {
     "name": "4 Bid srl",
@@ -25,6 +25,5 @@
     "italiano",
     "english"
   ],
-  "icon": "./icon.png",
   "privacyPolicyUrl": "https://www.4bid.it/privacy"
 }
