@@ -21,8 +21,8 @@ Con questo plugin Claude spiega come funziona HotelAccelerator e accompagna pass
 
 ## Come si aggiunge
 
-- **In Claude (web, app e telefono):** cerca «HotelAccelerator» nell'elenco dei plugin di Claude e aggiungilo.
-- **In Claude Code:**
+- **In Claude (web, app e telefono):** dopo l'approvazione e pubblicazione nella directory, cerca «HotelAccelerator» nell'elenco dei plugin di Claude e aggiungilo.
+- **In Claude Code (solo per chi ha accesso al repository privato):**
 
 ```
 /plugin install hotelaccelerator --marketplace fmancini-create/4bid-claude-plugins
@@ -64,7 +64,6 @@ Tutti i diritti riservati. Il plugin si può usare all'interno di Claude per ric
 - `skills/guida-hotelaccelerator/references/add-on.md` — ogni funzione aggiuntiva: cosa fa e come si configura
 - `skills/guida-hotelaccelerator/references/domande-frequenti.md` — problemi e domande comuni con la risposta
 - `skills/guida-hotelaccelerator/references/regole-suite.md` — regole comuni della suite 4BID
-- `icon.png` — icona di HotelAccelerator.
 
 ## In English
 

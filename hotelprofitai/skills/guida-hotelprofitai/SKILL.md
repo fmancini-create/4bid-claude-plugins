@@ -1,6 +1,6 @@
 ---
-name: guida-hotelprofitai
-description: Guida e assistenza per chi usa HotelProfitAI (https://www.hotelprofitai.com), la piattaforma 4BID per il controllo di gestione delle strutture ricettive. Da usare quando qualcuno chiede come funziona HotelProfitAI, dove si trova una funzione, come si imposta o si usa qualcosa, cosa significa un colore del menu o un messaggio, come attivare una funzione o chiedere aiuto: per esempio conto economico, costi, ricavi, fatture, documenti da registrare, piano dei conti, centri di business, regole automatiche, Fatture in Cloud, Aruba, cassetto fiscale, budget, scadenziario, fornitori, costo camera, costi del personale, autofatture, bilanci, commercialista.
+name: "guida-hotelprofitai"
+description: "Guida e assistenza per chi usa HotelProfitAI (https://www.hotelprofitai.com), la piattaforma 4BID per il controllo di gestione delle strutture ricettive. Da usare quando qualcuno chiede come funziona HotelProfitAI, dove si trova una funzione, come si imposta o si usa qualcosa, cosa significa un colore del menu o un messaggio, come attivare una funzione o chiedere aiuto: per esempio conto economico, costi, ricavi, fatture, documenti da registrare, piano dei conti, centri di business, regole automatiche, Fatture in Cloud, Aruba, cassetto fiscale, budget, scadenziario, fornitori, costo camera, costi del personale, autofatture, bilanci, commercialista."
 ---
 
 # Guida a HotelProfitAI

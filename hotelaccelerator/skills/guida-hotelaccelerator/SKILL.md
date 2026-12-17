@@ -1,6 +1,6 @@
 ---
-name: guida-hotelaccelerator
-description: Guida e assistenza per chi usa HotelAccelerator (https://www.hotelaccelerator.com), la piattaforma principale della suite 4BID per le strutture ricettive. Da usare quando qualcuno chiede come funziona HotelAccelerator, dove si trova una funzione, come si imposta o si usa qualcosa, cosa significa un colore del menu o un messaggio, come attivare una funzione o chiedere aiuto: per esempio Inbox, canali (email, WhatsApp, Telegram, chat del sito, telefono, Facebook, Instagram), CRM, Telefonate, Recensioni, Marketing, campagne email, sito web, Messaggi automatici, Foto, Visite sito, Personale e turni, Attività, Assistente IA, Utenti e permessi, Collega il sito, gestionale.
+name: "guida-hotelaccelerator"
+description: "Guida e assistenza per chi usa HotelAccelerator (https://www.hotelaccelerator.com), la piattaforma principale della suite 4BID per le strutture ricettive. Da usare quando qualcuno chiede come funziona HotelAccelerator, dove si trova una funzione, come si imposta o si usa qualcosa, cosa significa un colore del menu o un messaggio, come attivare una funzione o chiedere aiuto: per esempio Inbox, canali (email, WhatsApp, Telegram, chat del sito, telefono, Facebook, Instagram), CRM, Telefonate, Recensioni, Marketing, campagne email, sito web, Messaggi automatici, Foto, Visite sito, Personale e turni, Attività, Assistente IA, Utenti e permessi, Collega il sito, gestionale."
 ---
 
 # Guida a HotelAccelerator

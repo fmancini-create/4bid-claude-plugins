@@ -1,6 +1,6 @@
 ---
-name: guida-santaddeo
-description: Guida e assistenza per chi usa Santaddeo (https://www.santaddeo.com), la piattaforma 4BID di revenue management. Da usare quando qualcuno chiede come funziona Santaddeo, dove si trova una funzione, come si imposta o si usa qualcosa, cosa significa un colore del menu o un messaggio, come attivare una funzione o chiedere aiuto: per esempio prezzi, tariffe, Pricing, Tariffa di partenza, algoritmo, fasce di occupazione, stagioni, Invia al PMS, Autopilot, gestionale (PMS, Scidoo, BRiG, Slope), Mappature, tipologie, Produzione, Prenotazioni, Booking Pace, Rate Shopper, Obiettivi, Recensioni, giorni di chiusura, pasti compresi.
+name: "guida-santaddeo"
+description: "Guida e assistenza per chi usa Santaddeo (https://www.santaddeo.com), la piattaforma 4BID di revenue management. Da usare quando qualcuno chiede come funziona Santaddeo, dove si trova una funzione, come si imposta o si usa qualcosa, cosa significa un colore del menu o un messaggio, come attivare una funzione o chiedere aiuto: per esempio prezzi, tariffe, Pricing, Tariffa di partenza, algoritmo, fasce di occupazione, stagioni, Invia al PMS, Autopilot, gestionale (PMS, Scidoo, BRiG, Slope), Mappature, tipologie, Produzione, Prenotazioni, Booking Pace, Rate Shopper, Obiettivi, Recensioni, giorni di chiusura, pasti compresi."
 ---
 
 # Guida a Santaddeo

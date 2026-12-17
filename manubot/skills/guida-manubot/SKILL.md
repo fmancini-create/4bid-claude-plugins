@@ -1,6 +1,6 @@
 ---
-name: guida-manubot
-description: Guida e assistenza per chi usa ManuBot (https://www.manubot.it), la piattaforma 4BID per manutenzioni e attività operative di hotel, aziende e condomini. Da usare quando qualcuno chiede come funziona ManuBot, dove si trova una funzione, come si imposta o si usa qualcosa, cosa significa un colore del menu o un messaggio, come attivare una funzione o chiedere aiuto: per esempio interventi, guasti, segnalazioni, manutenzione programmata, asset, impianti, attrezzature, camere, Housekeeping, biancheria, minibar, SuperGovernante, bot WhatsApp o Telegram, vocale, priorità, gruppi di operatori, ditte esterne, calendario, report.
+name: "guida-manubot"
+description: "Guida e assistenza per chi usa ManuBot (https://www.manubot.it), la piattaforma 4BID per manutenzioni e attività operative di hotel, aziende e condomini. Da usare quando qualcuno chiede come funziona ManuBot, dove si trova una funzione, come si imposta o si usa qualcosa, cosa significa un colore del menu o un messaggio, come attivare una funzione o chiedere aiuto: per esempio interventi, guasti, segnalazioni, manutenzione programmata, asset, impianti, attrezzature, camere, Housekeeping, biancheria, minibar, SuperGovernante, bot WhatsApp o Telegram, vocale, priorità, gruppi di operatori, ditte esterne, calendario, report."
 ---
 
 # Guida a ManuBot
