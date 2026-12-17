@@ -1,8 +1,8 @@
 {
   "name": "santaddeo",
   "displayName": "Santaddeo",
-  "version": "1.0.2",
-  "description": "Guida e assistenza su Santaddeo di 4BID: come funziona, dove si trova ogni funzione, come configurarla passo passo e come chiedere aiuto.",
+  "version": "1.0.3",
+  "description": "Santaddeo spiegato da Claude, passo passo: prezzi, Autopilot, invio al gestionale, produzione e recensioni, con il link alla pagina giusta. Step-by-step help for Santaddeo, in any language.",
   "author": {
     "name": "4 Bid srl",
     "email": "clienti@4bid.it",
@@ -16,9 +16,13 @@
     "santaddeo",
     "hotel",
     "hospitality",
+    "revenue management",
+    "hotel pricing",
+    "pms",
     "guida",
     "assistenza",
-    "italiano"
+    "italiano",
+    "english"
   ],
   "icon": "./icon.png",
   "privacyPolicyUrl": "https://www.4bid.it/privacy"
