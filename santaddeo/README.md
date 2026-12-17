@@ -1,8 +1,18 @@
-# Santaddeo — guida e assistenza per Claude
+# Santaddeo — guida e assistenza in Claude
+
+**Chiedi a Claude come si fa una cosa in Santaddeo: in pochi secondi hai i passi giusti, con il link alla pagina e il nome esatto del pulsante da premere.** Niente manuali da cercare, niente attese al telefono.
 
 Plugin ufficiale di **4 Bid srl** per chi usa **Santaddeo** (https://www.santaddeo.com), la piattaforma 4BID di revenue management: calcola i prezzi delle camere, li invia al gestionale delle prenotazioni (PMS) e mostra produzione, prenotazioni, andamento e recensioni.
 
-Con questo plugin Claude spiega come funziona Santaddeo e accompagna passo passo, in parole semplici: per ogni passo dà il link diretto alla pagina giusta, il nome esatto del pulsante da premere e come si vede che è fatto. È pensato per albergatori, personale e collaboratori che non sono esperti di computer.
+*English below: Claude answers in the language you write in.*
+
+## Perché usarlo
+
+- **Risposte subito, a qualsiasi ora:** anche la sera e nel fine settimana.
+- **Un passo alla volta:** link diretto alla pagina, nome esatto del pulsante e come si vede che è fatto.
+- **Per tutta la squadra:** titolari, reception e collaboratori, anche chi non è esperto di computer.
+- **In ogni lingua:** risponde nella lingua di chi scrive; voci e pulsanti restano scritti come in Santaddeo, con la traduzione.
+- **Scritto da chi ha costruito Santaddeo:** le guide seguono le pagine vere della piattaforma.
 
 ## Cosa sa fare
 
@@ -18,6 +28,30 @@ Con questo plugin Claude spiega come funziona Santaddeo e accompagna passo passo
 - «Da dove comincio per far calcolare i prezzi a Santaddeo?»
 - «La struttura è chiusa a novembre: come lo dico a Santaddeo?»
 - «I prezzi non arrivano al gestionale: cosa controllo?»
+
+## English
+
+**Ask Claude how to do something in Santaddeo and get the right steps in seconds, with a direct link to the page and the exact button to press.** No manuals to dig through, no waiting on the phone.
+
+Santaddeo is 4BID's revenue management platform for hotels: it calculates room rates, sends them to your property management system (PMS) and shows production, bookings, booking pace and reviews. This official 4 Bid srl plugin teaches Claude how Santaddeo works, so it can guide owners, front desk staff and collaborators step by step, in plain words and in any language. Santaddeo's screens are in Italian: Claude quotes menu items and buttons exactly as they appear on screen, with a translation.
+
+What it can do:
+
+- Explain what every menu item is for and where to find a feature.
+- Guide you through the first setup of Santaddeo and of each add-on.
+- Explain menu colours, how to switch on a feature and how to get help.
+- Answer the most frequent questions.
+
+Example questions:
+
+- “How do I connect Google and Booking.com reviews in Santaddeo?”
+- “Where do I start to let Santaddeo calculate my rates?”
+- “The hotel is closed in November: how do I tell Santaddeo?”
+- “Rates are not reaching my PMS: what should I check?”
+
+How to add it: in Claude, open “Plugins” (or “Customize”) in the left sidebar, go to “Discover”, search for “Santaddeo” and press “Add”.
+
+It does not read your data or change anything in Santaddeo: it explains how to do it. It contains only text and instructions, runs no programs, connects to no service and sends, collects or stores no data. Privacy policy: https://www.4bid.it/privacy — Contact: clienti@4bid.it
 
 ## Come si aggiunge
 

@@ -1,8 +1,8 @@
 {
   "name": "hotelaccelerator",
   "displayName": "HotelAccelerator",
-  "version": "1.0.2",
-  "description": "Guida e assistenza su HotelAccelerator di 4BID: come funziona, dove si trova ogni funzione, come configurarla passo passo e come chiedere aiuto.",
+  "version": "1.0.3",
+  "description": "HotelAccelerator spiegato da Claude, passo passo: messaggi degli ospiti, WhatsApp, contatti, sito, marketing e turni, con il link alla pagina giusta. Step-by-step help for HotelAccelerator, in any language.",
   "author": {
     "name": "4 Bid srl",
     "email": "clienti@4bid.it",
@@ -16,9 +16,14 @@
     "hotelaccelerator",
     "hotel",
     "hospitality",
+    "guest messaging",
+    "whatsapp",
+    "crm",
+    "hotel marketing",
     "guida",
     "assistenza",
-    "italiano"
+    "italiano",
+    "english"
   ],
   "icon": "./icon.png",
   "privacyPolicyUrl": "https://www.4bid.it/privacy"
