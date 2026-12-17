@@ -1,0 +1,20 @@
+# Plugin di Claude per le piattaforme 4BID
+
+Plugin ufficiali di **4 Bid srl** per Claude: uno per ogni piattaforma della suite 4BID per strutture ricettive.
+
+| Plugin | Piattaforma | Cartella |
+| --- | --- | --- |
+| HotelAccelerator | https://www.hotelaccelerator.com | [`hotelaccelerator/`](./hotelaccelerator) |
+| Santaddeo | https://www.santaddeo.com | [`santaddeo/`](./santaddeo) |
+| HotelProfitAI | https://www.hotelprofitai.com | [`hotelprofitai/`](./hotelprofitai) |
+| ManuBot | https://www.manubot.it | [`manubot/`](./manubot) |
+
+Ogni plugin insegna a Claude come funziona la sua piattaforma, così Claude può accompagnare albergatori e personale passo passo, con i link diretti alle pagine e i nomi esatti dei pulsanti. Sono plugin di sole istruzioni: non eseguono programmi, non si collegano a servizi e non inviano dati. I dettagli sono nel README di ogni cartella.
+
+## Licenza
+
+Tutti i diritti riservati — 4 Bid srl. Vedi il file `LICENSE` in ogni cartella.
+
+## Contatti
+
+clienti@4bid.it — https://www.4bid.it

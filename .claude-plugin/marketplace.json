@@ -1,0 +1,32 @@
+{
+  "name": "4bid",
+  "owner": {
+    "name": "4 Bid srl",
+    "email": "clienti@4bid.it"
+  },
+  "metadata": {
+    "description": "Plugin di Claude per le piattaforme 4BID per strutture ricettive."
+  },
+  "plugins": [
+    {
+      "name": "hotelaccelerator",
+      "source": "./hotelaccelerator",
+      "description": "Guida e assistenza su HotelAccelerator."
+    },
+    {
+      "name": "santaddeo",
+      "source": "./santaddeo",
+      "description": "Guida e assistenza su Santaddeo."
+    },
+    {
+      "name": "hotelprofitai",
+      "source": "./hotelprofitai",
+      "description": "Guida e assistenza su HotelProfitAI."
+    },
+    {
+      "name": "manubot",
+      "source": "./manubot",
+      "description": "Guida e assistenza su ManuBot."
+    }
+  ]
+}

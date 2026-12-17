@@ -1,0 +1,26 @@
+{
+  "name": "manubot",
+  "displayName": "ManuBot",
+  "version": "1.0.0",
+  "description": "Guida e assistenza su ManuBot di 4BID: come funziona, dove si trova ogni funzione, come configurarla passo passo e come chiedere aiuto.",
+  "author": {
+    "name": "4 Bid srl",
+    "email": "clienti@4bid.it",
+    "url": "https://www.4bid.it"
+  },
+  "homepage": "https://www.manubot.it",
+  "repository": "https://github.com/fmancini-create/4bid-claude-plugins",
+  "license": "LicenseRef-4BID-Proprietary",
+  "keywords": [
+    "4bid",
+    "manubot",
+    "hotel",
+    "hospitality",
+    "guida",
+    "assistenza",
+    "italiano"
+  ],
+  "icon": "./icon.png",
+  "documentationUrl": "https://github.com/fmancini-create/4bid-claude-plugins/tree/main/manubot",
+  "privacyPolicyUrl": "https://www.4bid.it/privacy"
+}

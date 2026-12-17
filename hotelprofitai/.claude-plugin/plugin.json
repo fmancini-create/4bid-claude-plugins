@@ -1,0 +1,26 @@
+{
+  "name": "hotelprofitai",
+  "displayName": "HotelProfitAI",
+  "version": "1.0.0",
+  "description": "Guida e assistenza su HotelProfitAI di 4BID: come funziona, dove si trova ogni funzione, come configurarla passo passo e come chiedere aiuto.",
+  "author": {
+    "name": "4 Bid srl",
+    "email": "clienti@4bid.it",
+    "url": "https://www.4bid.it"
+  },
+  "homepage": "https://www.hotelprofitai.com",
+  "repository": "https://github.com/fmancini-create/4bid-claude-plugins",
+  "license": "LicenseRef-4BID-Proprietary",
+  "keywords": [
+    "4bid",
+    "hotelprofitai",
+    "hotel",
+    "hospitality",
+    "guida",
+    "assistenza",
+    "italiano"
+  ],
+  "icon": "./icon.png",
+  "documentationUrl": "https://github.com/fmancini-create/4bid-claude-plugins/tree/main/hotelprofitai",
+  "privacyPolicyUrl": "https://www.4bid.it/privacy"
+}
