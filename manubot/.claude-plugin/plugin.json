@@ -1,7 +1,7 @@
 {
   "name": "manubot",
   "displayName": "ManuBot",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Guida e assistenza su ManuBot di 4BID: come funziona, dove si trova ogni funzione, come configurarla passo passo e come chiedere aiuto.",
   "author": {
     "name": "4 Bid srl",
@@ -20,7 +20,6 @@
     "assistenza",
     "italiano"
   ],
-  "icon": "./icon.png",
-  "documentationUrl": "https://github.com/fmancini-create/4bid-claude-plugins/tree/main/manubot",
+  "icon": "./.claude-plugin/icon.png",
   "privacyPolicyUrl": "https://www.4bid.it/privacy"
 }

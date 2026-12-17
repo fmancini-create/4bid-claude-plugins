@@ -22,8 +22,8 @@ Con questo plugin Claude spiega come funziona ManuBot e accompagna passo passo, 
 
 ## Come si aggiunge
 
-- **In Claude (web, app e telefono):** cerca «ManuBot» nell'elenco dei plugin di Claude e aggiungilo.
-- **In Claude Code:**
+- **In Claude (web, app e telefono):** dopo l'approvazione e pubblicazione nella directory, cerca «ManuBot» nell'elenco dei plugin di Claude e aggiungilo.
+- **In Claude Code (solo per chi ha accesso al repository privato):**
 
 ```
 /plugin install manubot --marketplace fmancini-create/4bid-claude-plugins
@@ -66,7 +66,6 @@ Tutti i diritti riservati. Il plugin si può usare all'interno di Claude per ric
 - `skills/guida-manubot/references/domande-frequenti.md` — problemi e domande comuni con la risposta
 - `skills/guida-manubot/references/bot.md` — cosa sa fare il bot su WhatsApp e Telegram, e i comandi
 - `skills/guida-manubot/references/regole-suite.md` — regole comuni della suite 4BID
-- `icon.png` — icona di ManuBot.
 
 ## In English
 
