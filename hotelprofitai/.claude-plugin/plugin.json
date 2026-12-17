@@ -1,7 +1,7 @@
 {
   "name": "hotelprofitai",
   "displayName": "HotelProfitAI",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "description": "HotelProfitAI spiegato da Claude, passo passo: fatture, costi, ricavi, conto economico, budget e commercialista, con il link alla pagina giusta. Step-by-step help for HotelProfitAI, in any language.",
   "author": {
     "name": "4 Bid srl",
@@ -25,6 +25,5 @@
     "italiano",
     "english"
   ],
-  "icon": "./icon.png",
   "privacyPolicyUrl": "https://www.4bid.it/privacy"
 }
