@@ -1,7 +1,7 @@
 {
   "name": "hotelprofitai",
   "displayName": "HotelProfitAI",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Guida e assistenza su HotelProfitAI di 4BID: come funziona, dove si trova ogni funzione, come configurarla passo passo e come chiedere aiuto.",
   "author": {
     "name": "4 Bid srl",
@@ -20,6 +20,6 @@
     "assistenza",
     "italiano"
   ],
-  "icon": "./.claude-plugin/icon.png",
+  "icon": "./icon.png",
   "privacyPolicyUrl": "https://www.4bid.it/privacy"
 }
