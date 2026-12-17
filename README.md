@@ -9,6 +9,8 @@ Plugin ufficiali di **4 Bid srl** per Claude: uno per ogni piattaforma della sui
 | HotelProfitAI | https://www.hotelprofitai.com | [`hotelprofitai/`](./hotelprofitai) |
 | ManuBot | https://www.manubot.it | [`manubot/`](./manubot) |
 
+I quattro plugin sono pubblicati nella directory di Claude (17 dicembre 2026): si trovano cercando il nome della piattaforma.
+
 Ogni plugin insegna a Claude come funziona la sua piattaforma, così Claude può accompagnare albergatori e personale passo passo, con i link diretti alle pagine e i nomi esatti dei pulsanti. Sono plugin di sole istruzioni: non eseguono programmi, non si collegano a servizi e non inviano dati. I dettagli sono nel README di ogni cartella.
 
 ## Licenza

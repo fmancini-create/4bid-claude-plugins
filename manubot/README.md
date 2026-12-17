@@ -22,8 +22,8 @@ Con questo plugin Claude spiega come funziona ManuBot e accompagna passo passo, 
 
 ## Come si aggiunge
 
-- **In Claude (web, app e telefono):** dopo l'approvazione e pubblicazione nella directory, cerca «ManuBot» nell'elenco dei plugin di Claude e aggiungilo.
-- **In Claude Code (solo per chi ha accesso al repository privato):**
+- **In Claude (web, app e telefono):** è pubblicato nella directory di Claude. Nella barra a sinistra apri «Plugins» (o «Customize»), vai su «Discover», cerca «ManuBot» e premi «Add».
+- **In Claude Code (solo per il team 4BID, dal repository di 4BID):**
 
 ```
 /plugin install manubot --marketplace fmancini-create/4bid-claude-plugins
