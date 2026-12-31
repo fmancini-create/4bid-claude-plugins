@@ -49,6 +49,7 @@ Come usarli:
 Cosa vogliono dire:
 
 - `bookings_count` sono le richieste del CRM segnate come confermate: **non** sono le prenotazioni del gestionale. Dirlo sempre.
+- Tutti e due contano solo le richieste a cui una persona ha dato quella fase nel CRM. Se il numero è zero, dirlo così: «nessuna richiesta è segnata come confermata in questo periodo». Non vuol dire che non sono arrivate richieste.
 - `pending_quotes_count` sono i preventivi del CRM ancora in attesa. Il periodo guarda quando la richiesta è arrivata in quella fase.
 
 Quando i numeri non arrivano:
