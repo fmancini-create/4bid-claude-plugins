@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "hotelprofitai": {
+      "type": "http",
+      "url": "https://www.4bid-intelligence.com/api/mcp/hotelprofitai"
+    }
+  }
+}

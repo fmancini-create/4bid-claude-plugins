@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "manubot": {
+      "type": "http",
+      "url": "https://www.4bid-intelligence.com/api/mcp/manubot"
+    }
+  }
+}
