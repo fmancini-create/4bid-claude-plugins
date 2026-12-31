@@ -11,7 +11,7 @@ Plugin ufficiali di **4 Bid srl** per Claude: uno per ogni piattaforma della sui
 
 I quattro plugin sono pubblicati nella directory di Claude (17 dicembre 2026): si trovano cercando il nome della piattaforma.
 
-Ogni plugin insegna a Claude come funziona la sua piattaforma, così Claude può accompagnare albergatori e personale passo passo, con i link diretti alle pagine e i nomi esatti dei pulsanti. Sono plugin di sole istruzioni: non eseguono programmi, non si collegano a servizi e non inviano dati. I dettagli sono nel README di ogni cartella.
+Ogni plugin insegna a Claude come funziona la sua piattaforma, così Claude può accompagnare albergatori e personale passo passo, con i link diretti alle pagine e i nomi esatti dei pulsanti. Chi collega il suo account 4BID può anche chiedere i numeri della sua struttura: sola lettura, solo totali, solo quello che il suo account può vedere. I plugin non eseguono programmi. I dettagli sono nel README di ogni cartella.
 
 ## Licenza
 

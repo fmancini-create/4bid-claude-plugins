@@ -21,6 +21,7 @@ Plugin ufficiale di **4 Bid srl** per chi usa **HotelAccelerator** (https://www.
 - Accompagnare nella configurazione di ogni funzione aggiuntiva (add-on), con gli stessi passi della procedura guidata della piattaforma.
 - Spiegare i colori del menu, come si attiva una funzione e come si chiede aiuto.
 - Rispondere alle domande più frequenti.
+- **Leggere i numeri veri della tua struttura**, se colleghi il tuo account 4BID: richieste del CRM segnate come confermate e preventivi in attesa di risposta. Solo lettura.
 
 ## Esempi di domande
 
@@ -28,6 +29,7 @@ Plugin ufficiale di **4 Bid srl** per chi usa **HotelAccelerator** (https://www.
 - «Voglio che i messaggi delle prenotazioni li veda solo la reception: come faccio?»
 - «Devo installare un codice sul sito per le offerte dell'ultimo minuto?»
 - «Perché alcune voci del menu sono rosse?»
+- «Quanti preventivi di dicembre aspettano ancora una risposta?» (con l'account collegato)
 
 ## English
 
@@ -41,6 +43,7 @@ What it can do:
 - Guide you through the first setup of HotelAccelerator and of each add-on.
 - Explain menu colours, how to switch on a feature and how to get help.
 - Answer the most frequent questions.
+- **Read your property's real figures** if you connect your 4BID account: CRM requests marked as confirmed and quotes waiting for an answer. Read-only.
 
 Example questions:
 
@@ -48,10 +51,11 @@ Example questions:
 - “I want only the front desk to see booking messages: how do I do that?”
 - “Do I need to install code on my website for last-minute offers?”
 - “Why are some menu items red?”
+- “How many December quotes are still waiting for an answer?” (with your account connected)
 
 How to add it: in Claude, open “Plugins” (or “Customize”) in the left sidebar, go to “Discover”, search for “HotelAccelerator” and press “Add”.
 
-It does not read your data or change anything in HotelAccelerator: it explains how to do it. It contains only text and instructions, runs no programs, connects to no service and sends, collects or stores no data. Privacy policy: https://www.4bid.it/privacy — Contact: clienti@4bid.it
+It works as a guide without connecting anything. If you choose to connect your 4BID account, Claude can also read the totals listed above through 4BID's own server (https://www.4bid-intelligence.com), only for the property and the data your account is allowed to see. It is read-only: it cannot change anything in HotelAccelerator, and it never sees guest data, messages or payments. You can disconnect it at any time in HotelAccelerator, under “Il mio profilo” (My profile) → “App collegate” (Connected apps). The plugin runs no programs on your computer. Privacy policy: https://www.4bid.it/privacy — Contact: clienti@4bid.it
 
 ## Come si aggiunge
 
@@ -64,13 +68,27 @@ It does not read your data or change anything in HotelAccelerator: it explains h
 
 ## Cosa non fa
 
-- Non legge i dati della struttura e non fa operazioni dentro HotelAccelerator: dice come farle. Per i numeri veri e per far fare le operazioni a un assistente c'è 4BID Intelligence, dentro le piattaforme, per chi lo ha attivo.
+- Non cambia niente dentro HotelAccelerator: spiega come farlo. Per far fare le operazioni a un assistente c'è 4BID Intelligence, dentro le piattaforme, per chi lo ha attivo.
+- Senza account collegato non vede nessun dato della struttura. Con l'account collegato legge solo i totali scritti sopra: mai dati degli ospiti, messaggi o pagamenti.
 - Non dice prezzi: i prezzi delle funzioni sono solo nel Marketplace 4BID (https://www.4bid.it/marketplace).
 - Non chiede password, codici o dati di pagamento.
 
 ## Dati e privacy
 
-Il plugin contiene solo testi e istruzioni (una skill con i suoi file di riferimento). Non esegue programmi, non si collega a nessun servizio, non scarica nulla e non invia, raccoglie o salva dati. Le risposte le scrive Claude usando questi testi. I link nelle risposte portano alle pagine di HotelAccelerator, che l'utente apre se vuole.
+Il plugin contiene testi e istruzioni (una skill con i suoi file di riferimento) e l'indirizzo del collegamento a 4BID. Non esegue programmi sul tuo computer e non scarica nulla.
+
+**Se non colleghi l'account**, il plugin non manda e non legge nessun dato.
+
+**Se colleghi l'account 4BID** (lo decidi tu, con «Consenti»):
+
+- Claude chiede i numeri al server di 4BID, https://www.4bid-intelligence.com, mandando solo la struttura e le date.
+- Riceve solo totali: richieste del CRM segnate come confermate e preventivi in attesa di risposta.
+- Vede solo quello che il tuo account può vedere, e 4BID lo ricontrolla a ogni lettura.
+- 4BID conserva il permesso che hai dato e la data dell'ultimo uso. Non riceve la tua conversazione con Claude.
+- La password si scrive solo nella pagina di HotelAccelerator, mai in Claude.
+- Lo scolleghi quando vuoi da HotelAccelerator: «Il mio profilo» → «App collegate».
+
+I link nelle risposte portano alle pagine di HotelAccelerator, che apri se vuoi.
 
 Informativa privacy di 4 Bid srl: https://www.4bid.it/privacy
 
@@ -92,6 +110,7 @@ Tutti i diritti riservati. Il plugin si può usare all'interno di Claude per ric
 
 ## Contenuto del plugin
 
+- `.mcp.json` — indirizzo del collegamento a 4BID (sola lettura, si usa solo se colleghi il tuo account)
 - `skills/guida-hotelaccelerator/SKILL.md` — come Claude deve rispondere.
 - `skills/guida-hotelaccelerator/references/menu.md` — tutte le voci del menu con link e a cosa servono
 - `skills/guida-hotelaccelerator/references/primi-passi.md` — la prima configurazione, passo per passo
@@ -101,4 +120,4 @@ Tutti i diritti riservati. Il plugin si può usare all'interno di Claude per ric
 
 ## In English
 
-This is the official plugin by 4 Bid srl for users of HotelAccelerator (https://www.hotelaccelerator.com), an Italian SaaS platform for hotels and hospitality businesses. It is a skills-only plugin, written in Italian: it teaches Claude how HotelAccelerator works (menus, first setup, add-on setup steps, frequently asked questions) so Claude can guide users step by step with direct links and exact button names. It runs no code, connects to no service, and sends, collects, or stores no data. It does not quote prices and never asks for passwords or payment details. Example prompt: "Come collego WhatsApp della struttura a HotelAccelerator?" Contact: clienti@4bid.it.
+This is the official plugin by 4 Bid srl for users of HotelAccelerator (https://www.hotelaccelerator.com), an Italian SaaS platform for hotels and hospitality businesses. It contains one skill, written in Italian, that teaches Claude how HotelAccelerator works (menus, first setup, add-on setup steps, frequently asked questions), and one remote MCP server run by 4 Bid srl (https://www.4bid-intelligence.com/api/mcp/hotelaccelerator). The server is optional for the user: it needs an OAuth sign-in with the user's own 4BID account and offers two read-only tools, `list_authorized_properties` and `get_hotelaccelerator_summary`, which return aggregate figures only (CRM requests marked as confirmed and quotes waiting for an answer). It receives a property and a date range, returns no guest data, messages or payment details, and cannot change anything. The plugin runs no code on the user's computer. It does not quote prices and never asks for passwords or payment details. Example prompt: "Come collego WhatsApp della struttura a HotelAccelerator?" Contact: clienti@4bid.it.
